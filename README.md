@@ -1,21 +1,27 @@
-﻿# Mohammad Rostami — محمد رستمی
+﻿# Hi, I'm Mohammad Rostami (محمد رستمی)
 
-Founder & Instructor at [**Konkur Computer (`kunkurcomputer.ir`)**](https://kunkurcomputer.ir) — an open-data and exam-preparation platform for Iran's Master's & PhD Computer Engineering, Information Technology, and Computer Science entrance exams.
+M.Sc. Computer Engineering graduate (Sharif University of Technology) and founder of **[Konkur Computer (`kunkurcomputer.ir`)](https://kunkurcomputer.ir)** — Iran's data-driven platform for Master's & PhD Computer Engineering, Information Technology, and Computer Science entrance exams (`8,123` solved questions, `1,982` verified scorecards, `685` official program codes, `310` hosted past exam PDFs).
 
-### Featured Platforms & Free Tools
-- **Official Site:** [kunkurcomputer.ir](https://kunkurcomputer.ir)
-- **Master's 1406 Guide (Set 1277 — Subjects, Coefficients & Changes):** [kunkurcomputer.ir/guides/master-computer-engineering-1406](https://kunkurcomputer.ir/guides/master-computer-engineering-1406)
-- **Interactive 1406 Rank Estimator (1,928 Real Scorecards):** [kunkurcomputer.ir/rank-calculator/master-computer-engineering](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering)
-- **17-Year Question Budget Heatmap (1389–1405):** [kunkurcomputer.ir/budget](https://kunkurcomputer.ir/budget)
-- **Chapter-by-Chapter Question Bank (6,800+ Solved Questions):** [kunkurcomputer.ir/questions/subjects](https://kunkurcomputer.ir/questions/subjects)
-- **Official PDF Booklet & Answer Key Archive (310 PDFs, 1384–1405):** [kunkurcomputer.ir/guides/booklets-and-answer-keys](https://kunkurcomputer.ir/guides/booklets-and-answer-keys)
-- **PhD 1406 Computer Engineering Guide (Set 2354):** [kunkurcomputer.ir/guides/phd-computer-engineering-1406](https://kunkurcomputer.ir/guides/phd-computer-engineering-1406)
+### Flagship Free Public Tools & Guides on [kunkurcomputer.ir](https://kunkurcomputer.ir)
 
-### Open-Source Repositories & Open Datasets
-- [`Mrostami97/konkur-computer-1406`](https://github.com/Mrostami97/konkur-computer-1406) — Open CSV datasets (CC BY 4.0) of 17-year exam question counts & rank-band medians ([GitHub Pages](https://mrostami97.github.io/konkur-computer-1406/))
-- [`Mrostami97/konkur-computer-rank-1406`](https://github.com/Mrostami97/konkur-computer-rank-1406) — Lightweight Node.js & Python CLI/library for the 1406 weighted average formula ([GitHub Pages](https://mrostami97.github.io/konkur-computer-rank-1406/))
-- [`Mrostami97/exam-pdf-question-extractor`](https://github.com/Mrostami97/exam-pdf-question-extractor) — Deterministic exam PDF-to-JSON extraction toolkit
+- **[Master's Computer Engineering 1406 Complete Guide (Set 1277)](https://kunkurcomputer.ir/guides/master-computer-engineering-1406)** — Unified `1-2-4` weights, Linear Algebra & Programming Fundamentals roadmap.
+- **[Free 1406 Rank Estimator (Calibrated on 1,982 Scorecards)](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering)** — Zero-login, privacy-preserving browser estimator.
+- **[1,982 Verified Scorecards Hub (1400–1405)](https://kunkurcomputer.ir/report-cards)** — Rank-band median percentages & 28 flagship university admission ranges.
+- **[17-Year Question Budget Heatmap (1389–1405)](https://kunkurcomputer.ir/budget)** — Interactive subject counts + downloadable CC BY 4.0 CSV.
+- **[685 Official Program Codes & 6,890 Capacities Finder](https://kunkurcomputer.ir/programs)** — Filter state, night, Pardis, virtual, non-profit & Payam Noor capacities.
+- **[Free 120-Word Konkur English Vocab & SRS Flashcards](https://kunkurcomputer.ir/english-vocab)** — Zero-login spaced repetition + 10-question quiz.
+- **[PhD Computer Engineering 1406 Hub (16 Bahman 1405)](https://kunkurcomputer.ir/phd)** — Official `1-5-5` written & `50/50` interview simulator (GMAT removed) + 177 past PhD PDFs.
 
-### Channels
-- Website: [https://kunkurcomputer.ir](https://kunkurcomputer.ir)
-- Telegram Channel: [@kunkurcomputer](https://t.me/kunkurcomputer)
+### Open-Source Datasets, Calculators & Mirrors
+
+| Project | Links |
+|---|---|
+| **17-Year Question Budget Dataset (CC BY 4.0)** | [GitHub](https://github.com/Mrostami97/konkur-computer-1406) · [Read the Docs](https://konkur-computer-1406.readthedocs.io/en/latest/) · [Zenodo DOI](https://zenodo.org/records/25152419) · [Kaggle](https://www.kaggle.com/datasets/muhammadrostami/iran-computer-engineering-exam-konkur-1386-1405) · [Hugging Face](https://huggingface.co/datasets/error1997/konkur-computer-1406-budget) |
+| **685 Official Capacities & 28 Admission Ranks (CC BY 4.0)** | [GitHub](https://github.com/Mrostami97/iran-cs-admissions-1405-open-data) · [GitHub Pages](https://mrostami97.github.io/iran-cs-admissions-1405-open-data/) |
+| **120 Konkur English Vocab & Anki Deck (CC BY 4.0)** | [GitHub](https://github.com/Mrostami97/konkur-computer-english-vocab-1406) · [GitHub Pages](https://mrostami97.github.io/konkur-computer-english-vocab-1406/) |
+| **Master's 1406 Rank Formula (MIT)** | [GitHub](https://github.com/Mrostami97/konkur-computer-rank-1406) · [npm](https://www.npmjs.com/package/konkur-computer-rank-1406) · [PyPI](https://pypi.org/project/konkur-computer-rank-1406/) · [Zenodo DOI](https://zenodo.org/records/25152427) · [HF Space](https://huggingface.co/spaces/error1997/konkur-computer-1406-calculator) |
+| **PhD 1406 1-5-5 & Interview Calculator (MIT)** | [GitHub](https://github.com/Mrostami97/iran-cs-phd-1406-calculator) · [GitHub Pages](https://mrostami97.github.io/iran-cs-phd-1406-calculator/) |
+| **Exam PDF Question Extractor** | [GitHub](https://github.com/Mrostami97/exam-pdf-question-extractor) · [310 PDF Archive](https://kunkurcomputer.ir/guides/booklets-and-answer-keys) |
+
+### Official Channels
+[Website](https://kunkurcomputer.ir) · [YouTube (`@kunkurcomputer`)](https://www.youtube.com/@kunkurcomputer) · [Aparat](https://www.aparat.com/kunkurcomputer) · [LinkedIn](https://www.linkedin.com/company/kunkurcomputer/) · [Dev.to](https://dev.to/mrostami97) · [Hashnode](https://kunkurcomputer.hashnode.dev/) · [Telegram](https://t.me/kunkurcomputer)
