@@ -1,6 +1,6 @@
 ﻿# Hi, I'm Mohammad Rostami (محمد رستمی)
 
-M.Sc. Computer Engineering graduate (Sharif University of Technology) and founder of **[Konkur Computer (`kunkurcomputer.ir`)](https://kunkurcomputer.ir)** — Iran's data-driven platform for Master's & PhD Computer Engineering, Information Technology, and Computer Science entrance exams (`8,123` solved questions, `1,982` verified scorecards, `685` official program codes, `310` hosted past exam PDFs).
+M.Sc. Computer Engineering graduate (Sharif University of Technology) and founder of **[(`kunkurcomputer.ir`)](https://kunkurcomputer.ir)** — Iran's data-driven platform for Master's & PhD Computer Engineering, Information Technology, and Computer Science entrance exams (`8,123` solved questions, `1,982` verified scorecards, `685` official program codes, `310` hosted past exam PDFs).
 
 ### Flagship Free Public Tools & Guides on [kunkurcomputer.ir](https://kunkurcomputer.ir)
 
