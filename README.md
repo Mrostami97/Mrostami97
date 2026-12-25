@@ -1,6 +1,6 @@
 ﻿# Hi, I'm Mohammad Rostami (محمد رستمی)
 
-M.Sc. Computer Engineering graduate (Sharif University of Technology) and founder of **[(`kunkurcomputer.ir`)](https://kunkurcomputer.ir)** — Iran's data-driven platform for Master's & PhD Computer Engineering, Information Technology, and Computer Science entrance exams (`8,123` solved questions, `1,982` verified scorecards, `685` official program codes, `310` hosted past exam PDFs).
+M.Sc. Computer Engineering graduate (Sharif University of Technology) and founder of **[کنکور کامپیوتر — مرجع کنکور ارشد کامپیوتر ۱۴۰۶ (`kunkurcomputer.ir`)](https://kunkurcomputer.ir/)** — Iran's data-driven platform for Master's & PhD Computer Engineering, Information Technology, and Computer Science entrance exams (`8,123` solved questions, `1,982` verified scorecards, `685` official program codes, `310` hosted past exam PDFs).
 
 ### Flagship Free Public Tools & Guides on [kunkurcomputer.ir](https://kunkurcomputer.ir)
 
@@ -10,6 +10,9 @@ M.Sc. Computer Engineering graduate (Sharif University of Technology) and founde
 - **[17-Year Question Budget Heatmap (1389–1405)](https://kunkurcomputer.ir/budget)** — Interactive subject counts + downloadable CC BY 4.0 CSV.
 - **[685 Official Program Codes & 6,890 Capacities Finder](https://kunkurcomputer.ir/programs)** — Filter state, night, Pardis, virtual, non-profit & Payam Noor capacities.
 - **[Free 120-Word Konkur English Vocab & SRS Flashcards](https://kunkurcomputer.ir/english-vocab)** — Zero-login spaced repetition + 10-question quiz.
+- **[137 High-Frequency Konkur Syllabus Topics Directory](https://kunkurcomputer.ir/topics)** — Year-by-year stats & top-20 highest-yield topics.
+- **[Real Anonymized CS Apply Hub (1,136 Decisions, 50 Universities)](https://kunkurcomputer.ir/apply)** — Zero-PII admission/funding rates, Fee Waiver list & Cold Email templates.
+- **[360° CS/CE/IT Students Hub](https://kunkurcomputer.ir/students)** — Interactive [6-Track Curriculum & Prerequisite DAG](https://kunkurcomputer.ir/curriculum), [IEEE-754/Subnet/K-Map CS Tools](https://kunkurcomputer.ir/cs-tools), [WES & Bavarian GPA Converter](https://kunkurcomputer.ir/gpa-convert), and [Brilliant Talents Evaluator](https://kunkurcomputer.ir/brilliant-talents).
 - **[PhD Computer Engineering 1406 Hub (16 Bahman 1405)](https://kunkurcomputer.ir/phd)** — Official `1-5-5` written & `50/50` interview simulator (GMAT removed) + 177 past PhD PDFs.
 
 ### Open-Source Datasets, Calculators & Mirrors
